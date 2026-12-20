@@ -1,9 +1,10 @@
 # Compiled projects
 
-Three small command-line projects show how the same local development workflow handles different languages. Each folder includes source, build instructions, an example and limitations.
+These small command-line projects show how the same local development workflow handles different languages. Each folder includes source, build instructions, an example and limitations.
 
 | Project | Language | Design decision |
 | --- | --- | --- |
+| [Gesture to light](studio-damp-ease-light-cpp/) | C++20 | Combine a damped 10-bit signal with a smoothstep curve to control a blue-to-amber fade. |
 | [Energy accounting](energy-meter-c/) | C17 | Accumulate watt-seconds in 64-bit integers before conversion to avoid rounding each interval. |
 | [Depot routes](depot-paths-cpp/) | C++20 | Relax both directions of each link until the shortest routes stop changing. |
 | [Support queue](ticket-desk-csharp/) | C# | Track membership and service order separately so duplicate tickets stay out of the queue. |

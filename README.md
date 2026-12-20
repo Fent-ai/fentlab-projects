@@ -1,5 +1,7 @@
 # FentLab Projects
 
+[**Explore the compiled projects →**](native/) · C, C++ and C# examples with input, expected output and design notes.
+
 A local engineering lab for testing how AI-generated Python handles practical reporting problems.
 
 **22 checked components** · 6 workload utilities · 16 reporting experiments · Python 3.12

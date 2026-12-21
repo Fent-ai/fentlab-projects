@@ -29,6 +29,14 @@ In the original local trial, validation rejected the direct engineering draft be
 
 ## Find a project
 
+Search the checkout offline, or leave out the keywords to list everything. A Python result includes its import statement and contract. A native result points to its build guide.
+
+```sh
+python -m fentlab find pause
+python -m fentlab find gesture cmake
+python -m fentlab find Haltech
+```
+
 | I want to… | Open | Run from the root |
 | --- | --- | --- |
 | Calculate downtime | [Workload utilities](fentlab/utilities/) | `python -m doctest fentlab/utilities/pause_time.py` |

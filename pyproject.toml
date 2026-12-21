@@ -1,0 +1,26 @@
+[project]
+name = "fentlab-projects"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+description = "Offline verification harness for small, reviewed Python programs"
+
+[tool.setuptools.packages.find]
+include = ["fentlab*"]
+
+[tool.setuptools.package-data]
+fentlab = ["practice.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint.per-file-ignores]
+# Keep historical IDs, complete row schemas and the original control flow.
+"fentlab/engineering/P*.py" = ["N999", "RUF059"]
+"fentlab/office/P*.py" = ["N999", "RUF059"]
+"fentlab/network/P*.py" = ["N999", "RUF059"]
+"fentlab/utilities/*.py" = ["RUF059", "PLR1730", "SIM102"]

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 558" role="img" aria-labelledby="title desc">
+<title id="title">Gesture light step response</title>
+<desc id="desc">The controller changes from zero to 1023 at frame 5 and back to zero at frame 15. RGB values transition over several frames. A strip shows the actual color of each frame.</desc>
+<rect width="960" height="558" fill="#101826" rx="16"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#edf4ff">
+<text x="30" y="46" font-size="28" font-weight="700">From blue to amber and back</text>
+<text x="31" y="76" fill="#abbcd3">One step up, one step down. Each dot is a frame.</text>
+<rect x="210" y="110" width="360" height="316" rx="6" fill="#ffb54f" opacity=".055"/>
+<circle cx="668" cy="42" r="5" fill="#ff816d"/>
+<text x="681" y="47">Red</text>
+<circle cx="764" cy="42" r="5" fill="#67e3af"/>
+<text x="777" y="47">Green</text>
+<circle cx="860" cy="42" r="5" fill="#68b7ff"/>
+<text x="873" y="47">Blue</text>
+<text x="28" y="115" fill="#abbcd3" font-weight="600">INPUT</text>
+<path stroke="#314159" d="M66 138H930"/>
+<text x="54" y="143" fill="#abbcd3" text-anchor="end">1023</text>
+<path stroke="#314159" d="M66 174H930"/>
+<text x="54" y="179" fill="#abbcd3" text-anchor="end">0</text>
+<path d="M66 174H210V138H570V174H930" stroke="#ffbf70" stroke-width="3" fill="none"/>
+<text x="28" y="211" fill="#abbcd3" font-weight="600">RGB</text>
+<path stroke="#314159" d="M66 224H930"/>
+<text x="54" y="229" fill="#abbcd3" text-anchor="end">255</text>
+<path stroke="#314159" d="M66 270H930"/>
+<text x="54" y="275" fill="#abbcd3" text-anchor="end">192</text>
+<path stroke="#314159" d="M66 317H930"/>
+<text x="54" y="322" fill="#abbcd3" text-anchor="end">128</text>
+<path stroke="#314159" d="M66 364H930"/>
+<text x="54" y="369" fill="#abbcd3" text-anchor="end">64</text>
+<path stroke="#314159" d="M66 411H930"/>
+<text x="54" y="416" fill="#abbcd3" text-anchor="end">0</text>
+<path d="M210 183V427" stroke="#b2977d" stroke-dasharray="4 5"/>
+<path d="M570 183V427" stroke="#b2977d" stroke-dasharray="4 5"/>
+<polyline points="84,411 120,411 156,411 192,411 228,318 264,254 300,233 336,226 372,225 408,225 444,225 480,225 516,225 552,225 588,318 624,382 660,404 696,410 732,411 768,411 804,411 840,411 876,411 912,411" stroke="#ff816d" stroke-width="3" fill="none"/>
+<circle cx="84" cy="411" r="4" fill="#ff816d"/>
+<circle cx="120" cy="411" r="4" fill="#ff816d"/>
+<circle cx="156" cy="411" r="4" fill="#ff816d"/>
+<circle cx="192" cy="411" r="4" fill="#ff816d"/>
+<circle cx="228" cy="318" r="4" fill="#ff816d"/>
+<circle cx="264" cy="254" r="4" fill="#ff816d"/>
+<circle cx="300" cy="233" r="4" fill="#ff816d"/>
+<circle cx="336" cy="226" r="4" fill="#ff816d"/>
+<circle cx="372" cy="225" r="4" fill="#ff816d"/>
+<circle cx="408" cy="225" r="4" fill="#ff816d"/>
+<circle cx="444" cy="225" r="4" fill="#ff816d"/>
+<circle cx="480" cy="225" r="4" fill="#ff816d"/>
+<circle cx="516" cy="225" r="4" fill="#ff816d"/>
+<circle cx="552" cy="225" r="4" fill="#ff816d"/>
+<circle cx="588" cy="318" r="4" fill="#ff816d"/>
+<circle cx="624" cy="382" r="4" fill="#ff816d"/>
+<circle cx="660" cy="404" r="4" fill="#ff816d"/>
+<circle cx="696" cy="410" r="4" fill="#ff816d"/>
+<circle cx="732" cy="411" r="4" fill="#ff816d"/>
+<circle cx="768" cy="411" r="4" fill="#ff816d"/>
+<circle cx="804" cy="411" r="4" fill="#ff816d"/>
+<circle cx="840" cy="411" r="4" fill="#ff816d"/>
+<circle cx="876" cy="411" r="4" fill="#ff816d"/>
+<circle cx="912" cy="411" r="4" fill="#ff816d"/>
+<polyline points="84,411 120,411 156,411 192,411 228,353 264,313 300,300 336,295 372,294 408,294 444,294 480,294 516,294 552,294 588,353 624,393 660,407 696,410 732,411 768,411 804,411 840,411 876,411 912,411" stroke="#67e3af" stroke-width="3" fill="none"/>
+<circle cx="84" cy="411" r="4" fill="#67e3af"/>
+<circle cx="120" cy="411" r="4" fill="#67e3af"/>
+<circle cx="156" cy="411" r="4" fill="#67e3af"/>
+<circle cx="192" cy="411" r="4" fill="#67e3af"/>
+<circle cx="228" cy="353" r="4" fill="#67e3af"/>
+<circle cx="264" cy="313" r="4" fill="#67e3af"/>
+<circle cx="300" cy="300" r="4" fill="#67e3af"/>
+<circle cx="336" cy="295" r="4" fill="#67e3af"/>
+<circle cx="372" cy="294" r="4" fill="#67e3af"/>
+<circle cx="408" cy="294" r="4" fill="#67e3af"/>
+<circle cx="444" cy="294" r="4" fill="#67e3af"/>
+<circle cx="480" cy="294" r="4" fill="#67e3af"/>
+<circle cx="516" cy="294" r="4" fill="#67e3af"/>
+<circle cx="552" cy="294" r="4" fill="#67e3af"/>
+<circle cx="588" cy="353" r="4" fill="#67e3af"/>
+<circle cx="624" cy="393" r="4" fill="#67e3af"/>
+<circle cx="660" cy="407" r="4" fill="#67e3af"/>
+<circle cx="696" cy="410" r="4" fill="#67e3af"/>
+<circle cx="732" cy="411" r="4" fill="#67e3af"/>
+<circle cx="768" cy="411" r="4" fill="#67e3af"/>
+<circle cx="804" cy="411" r="4" fill="#67e3af"/>
+<circle cx="840" cy="411" r="4" fill="#67e3af"/>
+<circle cx="876" cy="411" r="4" fill="#67e3af"/>
+<circle cx="912" cy="411" r="4" fill="#67e3af"/>
+<polyline points="84,224 120,224 156,224 192,224 228,317 264,381 300,402 336,409 372,410 408,410 444,410 480,410 516,410 552,410 588,317 624,253 660,231 696,225 732,224 768,224 804,224 840,224 876,224 912,224" stroke="#68b7ff" stroke-width="3" fill="none"/>
+<circle cx="84" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="120" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="156" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="192" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="228" cy="317" r="4" fill="#68b7ff"/>
+<circle cx="264" cy="381" r="4" fill="#68b7ff"/>
+<circle cx="300" cy="402" r="4" fill="#68b7ff"/>
+<circle cx="336" cy="409" r="4" fill="#68b7ff"/>
+<circle cx="372" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="408" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="444" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="480" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="516" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="552" cy="410" r="4" fill="#68b7ff"/>
+<circle cx="588" cy="317" r="4" fill="#68b7ff"/>
+<circle cx="624" cy="253" r="4" fill="#68b7ff"/>
+<circle cx="660" cy="231" r="4" fill="#68b7ff"/>
+<circle cx="696" cy="225" r="4" fill="#68b7ff"/>
+<circle cx="732" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="768" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="804" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="840" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="876" cy="224" r="4" fill="#68b7ff"/>
+<circle cx="912" cy="224" r="4" fill="#68b7ff"/>
+<rect x="67" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 1 · RGB 0, 0, 255</title></rect>
+<text x="84" y="505" fill="#abbcd3" text-anchor="middle">1</text>
+<rect x="103" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 2 · RGB 0, 0, 255</title></rect>
+<text x="120" y="505" fill="#abbcd3" text-anchor="middle">2</text>
+<rect x="139" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 3 · RGB 0, 0, 255</title></rect>
+<text x="156" y="505" fill="#abbcd3" text-anchor="middle">3</text>
+<rect x="175" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 4 · RGB 0, 0, 255</title></rect>
+<text x="192" y="505" fill="#abbcd3" text-anchor="middle">4</text>
+<rect x="211" y="443" width="34" height="37" rx="4" fill="#7f4f80"><title>Frame 5 · RGB 127, 79, 128</title></rect>
+<text x="228" y="505" fill="#abbcd3" text-anchor="middle">5</text>
+<rect x="247" y="443" width="34" height="37" rx="4" fill="#d68629"><title>Frame 6 · RGB 214, 134, 41</title></rect>
+<text x="264" y="505" fill="#abbcd3" text-anchor="middle">6</text>
+<rect x="283" y="443" width="34" height="37" rx="4" fill="#f3980c"><title>Frame 7 · RGB 243, 152, 12</title></rect>
+<text x="300" y="505" fill="#abbcd3" text-anchor="middle">7</text>
+<rect x="319" y="443" width="34" height="37" rx="4" fill="#fc9e03"><title>Frame 8 · RGB 252, 158, 3</title></rect>
+<text x="336" y="505" fill="#abbcd3" text-anchor="middle">8</text>
+<rect x="355" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 9 · RGB 254, 159, 1</title></rect>
+<text x="372" y="505" fill="#abbcd3" text-anchor="middle">9</text>
+<rect x="391" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 10 · RGB 254, 159, 1</title></rect>
+<text x="408" y="505" fill="#abbcd3" text-anchor="middle">10</text>
+<rect x="427" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 11 · RGB 254, 159, 1</title></rect>
+<text x="444" y="505" fill="#abbcd3" text-anchor="middle">11</text>
+<rect x="463" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 12 · RGB 254, 159, 1</title></rect>
+<text x="480" y="505" fill="#abbcd3" text-anchor="middle">12</text>
+<rect x="499" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 13 · RGB 254, 159, 1</title></rect>
+<text x="516" y="505" fill="#abbcd3" text-anchor="middle">13</text>
+<rect x="535" y="443" width="34" height="37" rx="4" fill="#fe9f01"><title>Frame 14 · RGB 254, 159, 1</title></rect>
+<text x="552" y="505" fill="#abbcd3" text-anchor="middle">14</text>
+<rect x="571" y="443" width="34" height="37" rx="4" fill="#7f4f80"><title>Frame 15 · RGB 127, 79, 128</title></rect>
+<text x="588" y="505" fill="#abbcd3" text-anchor="middle">15</text>
+<rect x="607" y="443" width="34" height="37" rx="4" fill="#2718d8"><title>Frame 16 · RGB 39, 24, 216</title></rect>
+<text x="624" y="505" fill="#abbcd3" text-anchor="middle">16</text>
+<rect x="643" y="443" width="34" height="37" rx="4" fill="#0a06f5"><title>Frame 17 · RGB 10, 6, 245</title></rect>
+<text x="660" y="505" fill="#abbcd3" text-anchor="middle">17</text>
+<rect x="679" y="443" width="34" height="37" rx="4" fill="#0201fd"><title>Frame 18 · RGB 2, 1, 253</title></rect>
+<text x="696" y="505" fill="#abbcd3" text-anchor="middle">18</text>
+<rect x="715" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 19 · RGB 0, 0, 255</title></rect>
+<text x="732" y="505" fill="#abbcd3" text-anchor="middle">19</text>
+<rect x="751" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 20 · RGB 0, 0, 255</title></rect>
+<text x="768" y="505" fill="#abbcd3" text-anchor="middle">20</text>
+<rect x="787" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 21 · RGB 0, 0, 255</title></rect>
+<text x="804" y="505" fill="#abbcd3" text-anchor="middle">21</text>
+<rect x="823" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 22 · RGB 0, 0, 255</title></rect>
+<text x="840" y="505" fill="#abbcd3" text-anchor="middle">22</text>
+<rect x="859" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 23 · RGB 0, 0, 255</title></rect>
+<text x="876" y="505" fill="#abbcd3" text-anchor="middle">23</text>
+<rect x="895" y="443" width="34" height="37" rx="4" fill="#0000ff"><title>Frame 24 · RGB 0, 0, 255</title></rect>
+<text x="912" y="505" fill="#abbcd3" text-anchor="middle">24</text>
+<text x="498" y="537" text-anchor="middle">Frame</text>
+</g>
+</svg>

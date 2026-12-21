@@ -1,14 +1,16 @@
 # Compiled projects
 
-These small command-line projects show how the same local development workflow handles different languages. Each folder includes source, build instructions, an example and limitations.
+[Portfolio](../README.md) · [Verification guide](../docs/verification.md)
 
-| Project | Language | Design decision |
-| --- | --- | --- |
-| [Gesture to light](studio-damp-ease-light-cpp/) | C++20 | Combine a damped 10-bit signal with a smoothstep curve to control a blue-to-amber fade. |
-| [Energy accounting](energy-meter-c/) | C17 | Accumulate watt-seconds in 64-bit integers before conversion to avoid rounding each interval. |
-| [Depot routes](depot-paths-cpp/) | C++20 | Relax both directions of each link until the shortest routes stop changing. |
-| [Support queue](ticket-desk-csharp/) | C# | Track membership and service order separately so duplicate tickets stay out of the queue. |
+Each project reads standard input and prints its result. The linked folders contain source, an input contract, build instructions and example output.
 
-Gemma 4 12B generated these programs. Each passed four practice cases and four independent cases with frozen source in an offline container. The source was reviewed before publication. The examples assume bounded, well-formed input. Keep execution isolated.
+| Project | Question | Language | Verified model |
+| --- | --- | --- | --- |
+| [Gesture to light](studio-damp-ease-light-cpp/) | How does a damped controller step change the RGB output over successive frames? | C++20 | Gemma 4 12B |
+| [Energy accounting](energy-meter-c/) | How many watt-hours did the intervals consume, and what remains after conversion? | C17 | Gemma 4 12B |
+| [Depot routes](depot-paths-cpp/) | What is the cheapest route cost from the first depot to every other depot? | C++20 | Gemma 4 12B |
+| [Support queue](ticket-desk-csharp/) | Which ticket comes next after arrivals, cancellations and duplicate requests? | C# | Gemma 4 12B |
 
-For the Python reports and the evaluation method, see [FentLab Projects](../).
+The original lab checked frozen source with four practice and four independent cases per project in isolated containers. The public CI job builds the gesture filter and verifies its [step response](studio-damp-ease-light-cpp/response.svg) against the executable. The remaining projects have manual examples. Python verification totals exclude these native projects.
+
+For live CSV capture, see the separate [ECU Manager Sidecar](https://github.com/Fent-ai/Fent). Its build and device requirements are independent of this repository.

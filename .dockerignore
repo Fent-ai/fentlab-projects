@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!fentlab/
+!fentlab/**/*.py
+!fentlab/*.py
+!fentlab/practice.json

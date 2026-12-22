@@ -12,3 +12,7 @@ These small command-line projects show how the same local development workflow h
 Gemma 4 12B generated these programs. Each passed four practice cases and four independent cases with frozen source in an offline container. The source was reviewed before publication. The examples assume bounded, well-formed input. Keep execution isolated.
 
 For the Python reports and the evaluation method, see [FentLab Projects](../).
+
+## Scene analysis
+
+[Scene timing · C#](scene-trend-csharp/) finds the longest rise in scene durations and previews edits on a copy. This later project has a separate verification record of six final reference checks. See its walkthrough for the example and limits.

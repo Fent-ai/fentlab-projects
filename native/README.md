@@ -16,3 +16,7 @@ For the Python reports and the evaluation method, see [FentLab Projects](../).
 ## Scene analysis
 
 [Scene timing · C#](scene-trend-csharp/) finds the longest rise in scene durations and previews edits on a copy. This later project has a separate verification record of six final reference checks. See its walkthrough for the example and limits.
+
+## Dispatch planning
+
+[Shipment weight coverage · C#](shipment-coverage-csharp/) calculates the unused allowance for a dock and previews removing a shipment. Its corrected source passed six reference cases and three extra boundary checks.
